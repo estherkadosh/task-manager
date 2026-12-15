@@ -57,3 +57,11 @@ When the page loads, the saved tasks are read back from `localStorage`.
 
 Task text is inserted with `textContent`, so anything a user types is shown as
 plain text and is never run as HTML.
+
+## Scope
+
+A small front-end exercise: 208 lines of JavaScript and no tests beyond the manual
+checklist in `E2E_CHECKLIST.md`. Tasks live in one browser only, with no sync and
+no accounts.
+
+MIT licence.
